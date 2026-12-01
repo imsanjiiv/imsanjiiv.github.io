@@ -16,4 +16,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://isanjiiv.github.io/sitemap.xml
+Sitemap: https://imsanjiiv.github.io/sitemap.xml
