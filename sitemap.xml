@@ -97,10 +97,6 @@
       <!-- Image title: Sanjeev Kumar IT Workspace -->
     </image:image>
     <image:image>
-      <image:loc>https://imsanjiiv.github.io/assets/images/sanjeev-kumar-it.jpg</image:loc>
-      <!-- Image title: Sanjeev Kumar IT Professional Photo -->
-    </image:image>
-    <image:image>
       <image:loc>https://imsanjiiv.github.io/assets/images/sanjeev-kumar-network-admin.png</image:loc>
       <!-- Image title: Sanjeev Kumar Network Administrator -->
     </image:image>
@@ -116,6 +112,142 @@
     <lastmod>2026-10-09</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
+
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/01%20(19).jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/01%20(21).jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/01_Desktop_PC_Troubleshooting_Workstation.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/02_Desktop_PC_Open_Case_Internal_Components.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/03_M2_SSD_Comparison_Geonix_256GB_and_OEM.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/04_Laptop_M2_SSD_Installed.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/05_Microsoft_Office_License_Agreement_Screen.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/06_Dell_Laptop_Windows_Lock_Screen_01.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/07_Dell_Laptop_Windows_Lock_Screen_02.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/08_Lenovo_Laptop_Internal_Components_Overview.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/09_Lenovo_Laptop_Cooling_Fan_and_Heat_Pipe.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/10_Tapo_Security_Cameras_Front_View.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/11_Tapo_Dual_Lens_Security_Camera_Packaging.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/12_Windows_Domain_Workstation_Trust_Relationship_Error.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/13_Laptop_and_External_Monitor_Login_Setup.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/14_Epson_Printer_Maintenance_Box_End_of_Service_Life_Error.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/15_Laptop_Replacement_Cooling_Fans_Comparison.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/16_Laptop_Dual_Fan_Cooling_System_Overview.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/17_Laptop_Cooling_Fan_Label_Closeup.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/18_Laptop_Cooling_Fan_Replacement_In_Progress.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/19_Laptop_Motherboard_Dual_Fans_and_Copper_Heat_Pipes.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/20_Laptop_Removed_Cooling_Fan.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/21_Desktop_PC_GeForce_RTX_3060_Internal_View_01.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/22_Desktop_PC_GeForce_RTX_3060_Internal_View_02.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/23_HP_Desktop_PC_Open_Case_Internal_Components.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/24_HP_Desktop_PC_Windows_Boot_Screen.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/25_HP_Desktop_PC_Windows_Desktop_Test.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/26_Dell_Desktop_PC_Workstation_Setup.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/27_Dell_Monitor_Windows_Desktop_Car_Wallpaper.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/cabinet.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/dell-precision-5560-battery-replacement.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/dell-precision-5560-repairing.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/desktop-parts.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/fancy-motherboard-pc.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/hp-battery.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/laptop-1.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/laptop-keyboard.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/laptop-nic-card.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/laptop.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/nvme-ssd.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/open-laptop.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/refurbished%20laptop-buy.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/tools.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/x1-yoga-laptop.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://imsanjiiv.github.io/assets/images/services/x1-yoga.jpeg</image:loc>
+    </image:image>
   </url>
 
 </urlset>
